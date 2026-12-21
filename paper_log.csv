@@ -1,0 +1,2 @@
+time_utc,equity,cash,holdings,drawdown,positions,prices_json
+2026-12-21T16:54:47.880044+00:00,999.55,100.00,899.55,-0.000450,10,"{""AUDUSD"": 0.6488, ""EURJPY"": 172.891, ""EURUSD"": 1.0697, ""GBPJPY"": 206.451, ""GBPUSD"": 1.2771, ""NZDUSD"": 0.5365, ""USDCAD"": 1.439, ""USDCHF"": 0.8665, ""USDJPY"": 161.665, ""XAUUSD"": 3643.4}"
