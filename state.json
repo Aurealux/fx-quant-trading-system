@@ -125,22 +125,22 @@
       "fee": 0.045
     }
   ],
-  "runs": 33,
-  "last_run": "2026-12-29T12:08:15.061266+00:00",
+  "runs": 34,
+  "last_run": "2026-12-29T19:54:43.875037+00:00",
   "last_prices": {
-    "EURUSD": 1.068,
-    "USDJPY": 162.73,
-    "GBPUSD": 1.2793,
-    "AUDUSD": 0.6516,
-    "USDCAD": 1.4372,
-    "USDCHF": 0.8654,
-    "NZDUSD": 0.538,
-    "EURJPY": 173.778,
-    "GBPJPY": 208.107,
-    "XAUUSD": 3603.2
+    "EURUSD": 1.0627,
+    "USDJPY": 162.736,
+    "GBPUSD": 1.273,
+    "AUDUSD": 0.6498,
+    "USDCAD": 1.4409,
+    "USDCHF": 0.8685,
+    "NZDUSD": 0.5364,
+    "EURJPY": 172.92,
+    "GBPJPY": 207.148,
+    "XAUUSD": 3553.7
   },
-  "equity": 1000.7581279001256,
-  "drawdown": -0.00019664185667578327,
+  "equity": 997.8208770217816,
+  "drawdown": -0.003131090461194974,
   "first_run_date": "2026-12-21",
   "forward_days": 9,
   "strategy_version": "v1-2026-12-22",
@@ -148,9 +148,9 @@
     "data_status": "DELAYED",
     "market_status": "OPEN",
     "price_source": "stooq",
-    "fetched_utc": "2026-12-29T12:14:57.853208+00:00",
+    "fetched_utc": "2026-12-29T19:54:51.430217+00:00",
     "coverage": 1.0,
-    "gap_minutes": 488.8,
+    "gap_minutes": 466.5,
     "provisional": false,
     "fetch_error": ""
   },
@@ -477,6 +477,19 @@
       "coverage": 1.0,
       "gap_minutes": 488.8,
       "equity": 1000.76,
+      "provisional": false,
+      "fetch_error": ""
+    },
+    {
+      "started_utc": "2026-12-29T19:54:43.875037+00:00",
+      "fetched_utc": "2026-12-29T19:54:51.430217+00:00",
+      "asset_class": "forex",
+      "price_source": "stooq",
+      "market_status": "OPEN",
+      "data_status": "DELAYED",
+      "coverage": 1.0,
+      "gap_minutes": 466.5,
+      "equity": 997.82,
       "provisional": false,
       "fetch_error": ""
     }
